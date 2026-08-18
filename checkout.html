@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - PureBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">PureBite</a>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="products.html">Menu</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="header-buttons">
+            <a href="cart.html" class="cart-btn">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- CHECKOUT SECTION -->
+
+    <section class="checkout-page">
+
+        <div class="checkout-heading">
+
+            <p class="section-tag">CHECKOUT</p>
+
+            <h1>Complete Your <span>Order</span></h1>
+
+            <p>
+                Apni delivery details fill karein aur order place karein.
+            </p>
+
+        </div>
+
+
+        <div class="checkout-container">
+
+            <!-- DELIVERY FORM -->
+
+            <div class="checkout-form-box">
+
+                <h2>Delivery Details</h2>
+
+                <form id="checkout-form">
+
+                    <div class="form-group">
+
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">Mobile Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter your mobile number"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="address">Delivery Address</label>
+
+                        <textarea
+                            id="address"
+                            rows="5"
+                            placeholder="House no., street, area..."
+                            required
+                        ></textarea>
+
+                    </div>
+<!-- PAYMENT METHOD -->
+
+<div class="payment-section">
+
+    <label class="payment-title">
+        Payment Method
+    </label>
+
+    <div class="payment-options">
+
+        <!-- CASH ON DELIVERY -->
+
+        <label class="payment-card">
+
+            <input
+                type="radio"
+                name="payment"
+                value="Cash on Delivery"
+                checked
+            >
+
+            <div class="payment-card-content">
+
+                <div class="payment-icon">
+                    💵
+                </div>
+
+                <div class="payment-text">
+
+                    <h3>Cash on Delivery</h3>
+
+                    <p>
+                        Pay when your order is delivered
+                    </p>
+
+                </div>
+
+            </div>
+
+        </label>
+
+
+        <!-- ONLINE PAYMENT -->
+
+        <label class="payment-card">
+
+            <input
+                type="radio"
+                name="payment"
+                value="Online Payment"
+            >
+
+            <div class="payment-card-content">
+
+                <div class="payment-icon">
+                    💳
+                </div>
+
+                <div class="payment-text">
+
+                    <h3>Online Payment</h3>
+
+                    <p>
+                        Pay securely online
+                    </p>
+
+                </div>
+
+            </div>
+
+        </label>
+
+    </div>
+
+</div>
+<!-- DELIVERY TIME -->
+
+<div class="form-group">
+
+    <label for="delivery-time">
+        Preferred Delivery Time
+    </label>
+
+    <select id="delivery-time" required>
+
+        <option value="">
+            Select Delivery Time
+        </option>
+
+        <option value="As Soon As Possible">
+            As Soon As Possible
+        </option>
+
+        <option value="Breakfast">
+            🌅 Breakfast
+        </option>
+
+        <option value="Lunch">
+            ☀️ Lunch
+        </option>
+
+        <option value="Dinner">
+            🌙 Dinner
+        </option>
+
+    </select>
+
+</div>
+
+                    <button type="submit" class="place-order-btn">
+                        Place Order
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- ORDER SUMMARY -->
+
+            <div class="checkout-summary">
+
+                <h2>Your Order</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="checkout-total">
+
+                    <span>Total Amount</span>
+
+                    <strong id="checkout-total">₹0</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div>
+            <h2>PureBite</h2>
+
+            <p>
+                Freshly Cooked Food. Pure Ingredients. Better Taste.
+            </p>
+        </div>
+
+        <p class="copyright">
+            © 2026 PureBite. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="js/supabase.js"></script>
+
+<script src="js/checkout.js"></script>
+</body>
+
+</html>

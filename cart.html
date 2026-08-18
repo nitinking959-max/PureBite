@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Cart - PureBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">PureBite</a>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="products.html">Menu</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <div class="header-buttons">
+
+            <a href="cart.html" class="cart-btn active-cart">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CART SECTION -->
+
+    <section class="cart-page">
+
+        <div class="cart-heading">
+
+            <p class="section-tag">YOUR ORDER</p>
+
+            <h1>Your <span>Cart</span></h1>
+
+            <p>
+                Apne selected food items check karein aur order place karein.
+            </p>
+
+        </div>
+
+
+        <div class="cart-container">
+
+            <!-- CART ITEMS YAHAN JAVASCRIPT SE AAYENGE -->
+
+            <div id="cart-items"></div>
+
+
+            <!-- ORDER SUMMARY -->
+
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="cart-total">₹0</span>
+                </div>
+
+                <a href="checkout.html" class="checkout-btn" id="checkout-btn">
+                    Proceed to Checkout
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- EMPTY CART -->
+
+        <div class="empty-cart" id="empty-cart">
+
+            <div class="empty-cart-icon">🛒</div>
+
+            <h2>Your Cart is Empty</h2>
+
+            <p>
+                Abhi aapke cart me koi food item nahi hai.
+            </p>
+
+            <a href="products.html" class="primary-btn">
+                Explore Menu
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div>
+
+            <h2>PureBite</h2>
+
+            <p>
+                Freshly Cooked Food. Pure Ingredients. Better Taste.
+            </p>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 PureBite. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+
+</body>
+
+</html>

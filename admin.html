@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Admin Panel - PureBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- NEW ORDER NOTIFICATION -->
+
+    <div
+        id="new-order-notification"
+        class="new-order-notification"
+    >
+
+        <div class="notification-icon">
+            🔔
+        </div>
+
+        <div>
+
+            <h3>
+                New Order Received!
+            </h3>
+
+            <p id="notification-order-id">
+                A new customer order has arrived.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ADMIN HEADER -->
+
+    <header class="admin-header">
+
+        <div class="admin-logo">
+
+            <h2>
+                Pure<span>Bite</span>
+            </h2>
+
+            <p>Admin Panel</p>
+
+        </div>
+
+
+        <div class="admin-user">
+
+            <span>👤 Admin</span>
+
+            <a href="index.html">
+                View Website
+            </a>
+
+            <button
+                id="admin-logout-btn"
+                type="button"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ADMIN DASHBOARD -->
+
+    <main class="admin-dashboard">
+
+
+        <div class="admin-title">
+
+            <div>
+
+                <p class="section-tag">
+                    DASHBOARD
+                </p>
+
+                <h1>
+                    Order <span>Dashboard</span>
+                </h1>
+
+                <p>
+                    Manage and track all customer orders.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- STATISTICS -->
+
+        <section class="admin-stats">
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    📦
+                </div>
+
+                <div>
+
+                    <p>Total Orders</p>
+
+                    <h2 id="total-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🆕
+                </div>
+
+                <div>
+
+                    <p>New Orders</p>
+
+                    <h2 id="new-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🍳
+                </div>
+
+                <div>
+
+                    <p>Preparing</p>
+
+                    <h2 id="preparing-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🚚
+                </div>
+
+                <div>
+
+                    <p>Delivered</p>
+
+                    <h2 id="delivered-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ORDERS SECTION -->
+
+        <section class="admin-orders">
+
+            <div class="admin-orders-header">
+
+                <h2>
+                    Recent Orders
+                </h2>
+
+                <button id="refresh-orders">
+                    🔄 Refresh
+                </button>
+
+            </div>
+
+
+            <div
+                id="admin-orders-list"
+                class="admin-orders-list"
+            >
+
+                <div class="admin-empty">
+
+                    <div>
+                        📭
+                    </div>
+
+                    <h3>
+                        No Orders Yet
+                    </h3>
+
+                    <p>
+                        Customer orders will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- SUPABASE -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="js/supabase.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/admin.js"></script>
+
+
+</body>
+
+</html>
